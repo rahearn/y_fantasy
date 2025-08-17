@@ -13,3 +13,4 @@
 
 # VSCode alternate file extension
 .projections.json
+.shadowenv.d/

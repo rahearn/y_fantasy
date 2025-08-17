@@ -5,7 +5,7 @@ module YFantasy
     class Manager < BaseSubresource
       # Required attributes
       option :manager_id, type: Types::Coercible::Integer
-      option :guid
+      option :guid, optional: true
       option :nickname
 
       # Optional attributes
